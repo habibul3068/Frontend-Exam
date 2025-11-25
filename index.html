@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body id="home">
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-nav shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-4" href="index.html">
+                <span class="text-primary">M.</span>Portfolio
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav gap-2">
+                    <li class="nav-item"><a class="nav-link nav-custom" id="nav-home" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link nav-custom" id="nav-about" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link nav-custom" id="nav-portfolio" href="portfolio.html">Portfolio</a></li>
+                    <li class="nav-item"><a class="nav-link nav-custom" id="nav-service" href="service.html">Service</a></li>
+                    <li class="nav-item"><a class="nav-link nav-custom" id="nav-contact" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="min-vh-100 d-flex align-items-center pt-5">
+        <div class="container">
+            <div class="row align-items-center flex-column-reverse flex-lg-row">
+                <div class="col-lg-6 mt-4 mt-lg-0">
+                    <h5 class="text-info fw-bold text-uppercase">Welcome to my Portfolio Website</h5>
+                    <h1 class="display-3 fw-bold mb-3">I am <span class="text-primary">Habibul</span></h1>
+                    <p class="lead text-secondary mb-4">
+                        A Creative Web Application Developer. I build unique digital experiences using the latest web technologies.
+                    </p>
+                    <div class="d-flex gap-3">
+                        <a href="portfolio.html" class="btn btn-primary btn-lg px-4">View My Work</a>
+                        <a href="contact.html" class="btn btn-outline-light btn-lg px-4">Contact Me</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <img src="img/me.jpg" alt="Profile" class="rounded-circle profile-img shadow-lg">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 bg-black bg-opacity-25">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="card h-100 bg-dark text-white border-secondary hover-card p-4">
+                        <div class="card-body">
+                            <h3 class="card-title text-info mb-3">My Mission</h3>
+                            <p class="card-text">To create clean, efficient, and user-friendly websites and applications by learning continuously and improving my development skills every day. My mission is to help people and businesses with simple, practical, and reliable digital solutions.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card h-100 bg-dark text-white border-secondary hover-card p-4">
+                        <div class="card-body">
+                            <h3 class="card-title text-info mb-3">My Vision</h3>
+                            <p class="card-text">To become a skilled and confident full-stack developer who can build complete systems from front-end to back-end. I want to grow step-by-step and build a career where my work genuinely helps others. And there's a wish to travel across the world with her.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">My Services</h2>
+                <div class="bg-primary mx-auto" style="width: 60px; height: 3px;"></div>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card bg-dark text-white border-secondary hover-card h-100">
+                        <div class="card-body text-center p-4">
+                            <i class="fas fa-code fa-2x text-primary mb-3"></i>
+                            <h4 class="card-title my-3">Web Design</h4>
+                            <p class="small text-secondary">Creating beautiful and user-friendly interface designs.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card bg-dark text-white border-secondary hover-card h-100">
+                        <div class="card-body text-center p-4">
+                            <i class="fas fa-laptop-code fa-2x text-primary mb-3"></i>
+                            <h4 class="card-title my-3">Web Development</h4>
+                            <p class="small text-secondary">Building robust websites using HTML5, CSS3, and Bootstrap.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card bg-dark text-white border-secondary hover-card h-100">
+                        <div class="card-body text-center p-4">
+                            <i class="fas fa-database fa-2x text-primary mb-3"></i>
+                            <h4 class="card-title my-3">Database Management</h4>
+                            <p class="small text-secondary">Secure and efficient data storage solutions using MySQL & MongoDB.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 bg-black bg-opacity-25">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5">Client Feedback</h2>
+            <div id="feedbackCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#feedbackCarousel" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#feedbackCarousel" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#feedbackCarousel" data-bs-slide-to="2"></button>
+                    <button type="button" data-bs-target="#feedbackCarousel" data-bs-slide-to="3"></button>
+                </div>
+
+                <div class="carousel-inner">
+                    <div class="carousel-item active text-center">
+                        <div class="col-lg-8 mx-auto p-5 border border-primary rounded bg-dark shadow-lg">
+                            <i class="fas fa-chalkboard-teacher fa-3x text-primary mb-3"></i>
+                            <p class="lead fst-italic text-white">
+                                "An outstanding project submission. The code structure is clean, the dark theme is unique, and the responsiveness is perfect. Excellent work!"
+                            </p>
+                            <h5 class="mt-4 text-primary fw-bold">- Md Habibur Rahman</h5>
+                            <small class="text-secondary text-uppercase">Instructor</small>
+                        </div>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <div class="col-lg-8 mx-auto p-5 border border-secondary rounded bg-dark">
+                            <i class="fas fa-quote-left fa-3x text-secondary mb-3"></i>
+                            <p class="lead fst-italic text-light">
+                                "This is the best portfolio I have ever seen. Very unique style and it loads super fast!"
+                            </p>
+                            <h5 class="mt-4 text-info">- Alex Johnson</h5>
+                            <small class="text-secondary text-uppercase">CEO, TechCorp</small>
+                        </div>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <div class="col-lg-8 mx-auto p-5 border border-secondary rounded bg-dark">
+                            <i class="fas fa-quote-left fa-3x text-secondary mb-3"></i>
+                            <p class="lead fst-italic text-light">
+                                "Great attention to detail. I really love the glassmorphism effect on the navigation bar."
+                            </p>
+                            <h5 class="mt-4 text-info">- Sarah Parker</h5>
+                            <small class="text-secondary text-uppercase">Project Manager</small>
+                        </div>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <div class="col-lg-8 mx-auto p-5 border border-secondary rounded bg-dark">
+                            <i class="fas fa-thumbs-up fa-3x text-secondary mb-3"></i>
+                            <p class="lead fst-italic text-light">
+                                "Professional, timely, and skilled. Highly recommended for any frontend development work."
+                            </p>
+                            <h5 class="mt-4 text-info">- James Carter</h5>
+                            <small class="text-secondary text-uppercase">Senior Developer</small>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#feedbackCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#feedbackCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-4 text-center border-top border-secondary mt-5">
+        <div class="container">
+            <div class="mb-3 d-flex justify-content-center gap-4">
+                <a href="#" class="text-secondary text-decoration-none fs-4 hover-icon">
+                    <i class="fab fa-facebook"></i>
+                </a>
+                <a href="#" class="text-secondary text-decoration-none fs-4 hover-icon">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="#" class="text-secondary text-decoration-none fs-4 hover-icon">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+                <a href="#" class="text-secondary text-decoration-none fs-4 hover-icon">
+                    <i class="fab fa-x-twitter"></i>
+                </a>
+            </div>
+            <small class="text-secondary">
+                &copy; 2025 Personal Portfolio. All rights reserved to Md Habibul Goni.
+            </small>
+        </div>
+    </footer>
+
+
+
+    <script src="js/bootstrap.bundle.js"></script>
+</body>
+</html>

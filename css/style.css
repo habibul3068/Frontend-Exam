@@ -1,0 +1,113 @@
+/* 1. Dark Theme Base */
+body {
+    background-color: #0d1117; /* Deep Cyber-Dark */
+    color: #e6edf3;
+    font-family: sans-serif;
+}
+
+/* 2. Glassmorphism Navbar */
+.glass-nav {
+    background: rgba(13, 17, 23, 0.85); /* Semi-transparent dark */
+    backdrop-filter: blur(12px);       /* Blurs content behind it */
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* 3. Custom Hover for Cards */
+.hover-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.hover-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(13, 110, 253, 0.2) !important; /* Blue glow */
+    border-color: #0d6efd !important;
+}
+
+/* 4. Circle Image Profile */
+.profile-img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border: 5px solid rgba(255,255,255,0.1);
+}
+
+.hover-icon:hover {
+    color: #0d6efd !important; /* Changes to Blue on hover */
+    transform: translateY(-3px); /* Moves up slightly */
+    transition: 0.3s;
+}
+
+
+
+/* Navbar Style */
+.custom-nav {
+    background: rgba(0,0,0,0.55);
+    backdrop-filter: blur(10px);
+    transition: 0.3s ease;
+}
+
+/* Link Style */
+.nav-custom {
+    position: relative;
+    font-size: 1rem;
+    font-weight: 500;
+    color: #ddd !important;
+    padding: 8px 12px;
+    transition: 0.3s;
+}
+
+/* Hover underline */
+.nav-custom::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 2px;
+    width: 0;
+    background: #0d6efd;
+    transition: 0.3s ease;
+}
+
+.nav-custom:hover::after {
+    width: 100%;
+}
+
+/* ACTIVE PAGE UNDERLINE (Pure CSS, no JS) */
+#home #nav-home::after,
+#about #nav-about::after,
+#portfolio #nav-portfolio::after,
+#service #nav-service::after,
+#contact #nav-contact::after {
+    width: 100%;
+}
+
+#home #nav-home,
+#about #nav-about,
+#portfolio #nav-portfolio,
+#service #nav-service,
+#contact #nav-contact {
+    color: #0d6efd !important;
+}
+
+
+
+/* Glass card effect */
+.glass-card {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-radius: 20px;
+    padding: 25px;
+}
+
+/* Minimal input style for glass theme */
+.glass-input {
+    background: rgba(0, 0, 0, 0.35) !important;
+    border: 1px solid rgba(255, 255, 255, 0.15) !important;
+    backdrop-filter: blur(5px);
+    border-radius: 10px;
+}
+
+.glass-input::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
